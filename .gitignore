@@ -1,0 +1,9 @@
+*.apk
+*.exe
+*.zip
+*.rar
+*.7z
+*.iso
+node_modules/
+.DS_Store
+Thumbs.db
