@@ -43,6 +43,11 @@ SuperStock es un sistema de punto de venta e inventario para Windows con:
 
 > **No incluyas XAMPP en la prueba si ya tienes MySQL/MariaDB** — solo necesitas el servicio corriendo en el puerto 3306.
 
+
+📖 **[Manual interactivo en línea](https://g7-enterprise.github.io/superstock/manual/)** — disponible en 6 idiomas con lectura de voz.
+
+⬇️ **[Descargar XAMPP](https://www.apachefriends.org/download.html)** — elige el instalador para Windows.
+
 ---
 
 ## 🚀 Instalación (resumen)

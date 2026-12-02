@@ -1,0 +1,24 @@
+## ⚠️ BETA — Versión de prueba v4.6.308
+
+Gracias por probar SuperStock. Esta es una versión beta: puede contener errores.
+Si encuentras un fallo, repórtalo en [Issues](../../issues) con: versión, pasos,
+resultado esperado vs. actual, captura y logs. Tu reporte será corregido antes
+del lanzamiento comercial.
+
+> 🇪🇸 Español · [English](README.en.md) · [Italiano](README.it.md) · [Français](README.fr.md) · [Português](README.pt.md) · [Deutsch](README.de.md)
+
+### Instalación
+1. Instala [XAMPP](https://www.apachefriends.org/download.html) y arranca MySQL (puerto 3306)
+2. Ejecuta `SuperStock_Network_Setup_v4.6.308.exe` y elige idioma (**7 disponibles**)
+3. Elige **Master** (tienda única) o **Slave** (caja autónoma)
+4. Primer arranque: datos de la empresa + usuario administrador
+
+### Novedades de esta versión
+- **Instalador en 7 idiomas** — nuevo português (Brasil); el idioma elegido se propaga a la app y al actualizador
+- **Manual interactivo en 6 idiomas** con selector de idioma y lectura de voz
+- **Interfaz completa en 6 idiomas** con cambio en caliente
+- **Seguridad reforzada**: reglas Firebase por empresa, verificación de integridad del programa, licencias validadas en línea (Master y Esclavos)
+- App móvil multi-tenant con login seguro
+
+### Idiomas
+Interfaz: ES/EN/IT/FR/PT/DE · Instalador: + Português (Brasil) · Manual interactivo en 6 idiomas

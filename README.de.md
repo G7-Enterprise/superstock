@@ -43,6 +43,11 @@ SuperStock ist ein Kassensystem und Inventarsystem für Windows mit:
 
 > **Schließe XAMPP nicht aus der Testversion aus, wenn du bereits MySQL/MariaDB hast** — du benötigst nur den Dienst, der auf Port 3306 läuft.
 
+
+📖 **[Interaktives Handbuch online](https://g7-enterprise.github.io/superstock/manual/)** — verfügbar in 6 Sprachen mit Vorlesefunktion.
+
+⬇️ **[XAMPP herunterladen](https://www.apachefriends.org/download.html)** — wählen Sie das Windows-Installationsprogramm.
+
 ---
 
 ## 🚀 Installation (Zusammenfassung)
