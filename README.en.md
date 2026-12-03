@@ -12,6 +12,8 @@
 <img src="assets/portada-windows.png" alt="SuperStock — Punto de venta e inventario para Windows" width="720">
 </p>
 
+▶️ **[Watch the demo video](https://g7-enterprise.github.io/superstock/assets/video-superstock.mp4)** — SuperStock in action
+
 ## 🌐 Languages
 
 - [Español](README.md) · **English — this file** · [Italiano](README.it.md) · [Français](README.fr.md) · [Português](README.pt.md) · [Deutsch](README.de.md)
