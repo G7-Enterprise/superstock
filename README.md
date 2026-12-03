@@ -7,6 +7,11 @@
 
 ---
 
+
+<p align="center">
+<img src="assets/portada-windows.png" alt="SuperStock — Punto de venta e inventario para Windows" width="720">
+</p>
+
 ## 🌐 Idiomas
 
 - **Español** — este archivo
@@ -64,6 +69,11 @@ SuperStock es un sistema de punto de venta e inventario para Windows con:
 ---
 
 ## 📱 App móvil
+
+<p align="center">
+<img src="assets/portada-android.png" alt="SuperStock Mobile para Android" width="360">
+</p>
+
 
 `SuperStock_Mobile.apk` — catálogo, pedidos y cobros desde Android. Requiere vinculación con la Master (QR desde **Vincular dispositivo Android** en Configuración).
 
