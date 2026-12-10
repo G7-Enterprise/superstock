@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SuperStock — Descargar</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    min-height: 100vh; color: #e8eef2; padding: 40px 16px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header { text-align:center; margin-bottom: 36px; }
+  header img { height: 64px; border-radius: 12px; margin-bottom: 12px; }
+  h1 { font-size: 2rem; font-weight: 700; }
+  .sub { color: #9fb4c0; margin-top: 6px; }
+  .lang { margin-top: 10px; font-size: .85rem; }
+  .lang a { color:#7fd4ff; text-decoration:none; margin:0 6px; }
+  .card {
+    background: rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.1);
+    border-radius: 16px; padding: 24px; margin-bottom: 18px;
+    backdrop-filter: blur(6px);
+  }
+  .card h2 { font-size: 1.15rem; margin-bottom: 6px; display:flex; align-items:center; gap:10px; }
+  .card p { color:#a9bcc7; font-size:.92rem; line-height:1.5; margin-bottom:14px; }
+  .btn {
+    display:inline-block; padding: 13px 26px; border-radius: 10px;
+    font-weight:600; font-size:1rem; text-decoration:none;
+    transition: transform .15s, box-shadow .15s;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,.35); }
+  .btn-win { background:#2ecc71; color:#fff; }
+  .btn-apk { background:#3498db; color:#fff; }
+  .btn-ghost { background:rgba(255,255,255,.1); color:#dfe9ee; border:1px solid rgba(255,255,255,.18); }
+  .meta { font-size:.78rem; color:#7d93a1; margin-top:10px; }
+  .langs-grid { display:flex; flex-wrap:wrap; gap:8px; }
+  .langs-grid a {
+    padding:8px 14px; border-radius:8px; background:rgba(255,255,255,.07);
+    border:1px solid rgba(255,255,255,.12); color:#cfe0e8; text-decoration:none;
+    font-size:.85rem;
+  }
+  .langs-grid a:hover { background:rgba(255,255,255,.14); }
+  footer { text-align:center; color:#6d828d; font-size:.78rem; margin-top:26px; }
+  footer a { color:#7fd4ff; }
+  .warn { border-color: rgba(241,196,15,.35); }
+  .warn h2 { color:#f1c40f; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>SuperStock</h1>
+    <div class="sub" id="subtitle">Punto de venta e inventario para Windows y Android</div>
+    <div class="lang">
+      <a href="#" onclick="setLang('es');return false;">Español</a> ·
+      <a href="#" onclick="setLang('en');return false;">English</a>
+    </div>
+  </header>
+
+  <div class="card">
+    <h2>🪟 Windows — PC Master o caja</h2>
+    <p id="win-desc">Instalador completo (~525 MB). Incluye todo lo necesario; en el asistente eliges si este equipo será <b>Master</b> (tienda principal) o <b>Esclavo</b> (caja que se conecta a una Master).</p>
+    <a class="btn btn-win" id="win-btn" href="https://github.com/G7-Enterprise/superstock/releases/download/latest/SuperStock.Network.exe">⬇ Descargar para Windows</a>
+    <div class="meta" id="win-meta">Versión 4.6.329 · Windows 10/11 64 bits · Requiere XAMPP/MySQL en modo Master</div>
+  </div>
+
+  <div class="card warn">
+    <h2>🗄 Requisito previo (solo Master)</h2>
+    <p id="req-desc">El equipo <b>Master</b> necesita MySQL corriendo en el puerto 3306. Si no tienes XAMPP, descárgalo e instálalo <b>antes</b> de SuperStock. Los equipos esclavos no lo necesitan (MariaDB va incluido).</p>
+    <a class="btn btn-ghost" href="https://www.apachefriends.org/download.html" target="_blank" rel="noopener">⬇ Descargar XAMPP</a>
+  </div>
+
+  <div class="card">
+    <h2>📱 Android — App móvil</h2>
+    <p id="apk-desc">Catálogo, pedidos y cobros desde el teléfono (~9 MB). Se vincula a la Master escaneando un QR desde Configuración → Vincular dispositivo Android.</p>
+    <a class="btn btn-apk" id="apk-btn" href="https://github.com/G7-Enterprise/superstock/releases/download/latest/app-release.apk">⬇ Descargar APK</a>
+    <div class="meta">Android 8 o superior</div>
+  </div>
+
+  <div class="card">
+    <h2>📖 Manual interactivo</h2>
+    <p id="man-desc">Guía completa con lectura de voz, disponible en 6 idiomas:</p>
+    <div class="langs-grid" id="man-grid">
+      <a href="https://github.com/G7-Enterprise/superstock/releases/download/latest/MANUAL_SUPERSTOCK_INTERACTIVO.html">Español</a>
+      <a href="https://github.com/G7-Enterprise/superstock/releases/download/latest/MANUAL_SUPERSTOCK_INTERACTIVO_en.html">English</a>
+      <a href="https://github.com/G7-Enterprise/superstock/releases/download/latest/MANUAL_SUPERSTOCK_INTERACTIVO_it.html">Italiano</a>
+      <a href="https://github.com/G7-Enterprise/superstock/releases/download/latest/MANUAL_SUPERSTOCK_INTERACTIVO_fr.html">Français</a>
+      <a href="https://github.com/G7-Enterprise/superstock/releases/download/latest/MANUAL_SUPERSTOCK_INTERACTIVO_pt.html">Português</a>
+      <a href="https://github.com/G7-Enterprise/superstock/releases/download/latest/MANUAL_SUPERSTOCK_INTERACTIVO_de.html">Deutsch</a>
+    </div>
+  </div>
+
+  <footer>
+    <span id="foot">© 2026 G7 Enterprise · Versión beta — reporta fallos en</span>
+    <a href="https://github.com/G7-Enterprise/superstock/issues" target="_blank" rel="noopener">GitHub Issues</a>
+  </footer>
+</div>
+
+<script>
+const T = {
+  es: {
+    subtitle: 'Punto de venta e inventario para Windows y Android',
+    winDesc: 'Instalador completo (~525 MB). Incluye todo lo necesario; en el asistente eliges si este equipo será <b>Master</b> (tienda principal) o <b>Esclavo</b> (caja que se conecta a una Master).',
+    winBtn: '⬇ Descargar para Windows',
+    winMeta: 'Versión 4.6.329 · Windows 10/11 64 bits · Requiere XAMPP/MySQL en modo Master',
+    reqDesc: 'El equipo <b>Master</b> necesita MySQL corriendo en el puerto 3306. Si no tienes XAMPP, descárgalo e instálalo <b>antes</b> de SuperStock. Los equipos esclavos no lo necesitan (MariaDB va incluido).',
+    apkDesc: 'Catálogo, pedidos y cobros desde el teléfono (~9 MB). Se vincula a la Master escaneando un QR desde Configuración → Vincular dispositivo Android.',
+    apkBtn: '⬇ Descargar APK',
+    manDesc: 'Guía completa con lectura de voz, disponible en 6 idiomas:',
+    foot: '© 2026 G7 Enterprise · Versión beta — reporta fallos en'
+  },
+  en: {
+    subtitle: 'Point of sale and inventory for Windows and Android',
+    winDesc: 'Full installer (~525 MB). Includes everything needed; the wizard lets you choose whether this PC will be <b>Master</b> (main store) or <b>Slave</b> (register connecting to a Master).',
+    winBtn: '⬇ Download for Windows',
+    winMeta: 'Version 4.6.329 · Windows 10/11 64-bit · Requires XAMPP/MySQL in Master mode',
+    reqDesc: 'The <b>Master</b> PC needs MySQL running on port 3306. If you don\'t have XAMPP, download and install it <b>before</b> SuperStock. Slave PCs don\'t need it (MariaDB is bundled).',
+    apkDesc: 'Catalog, orders and payments from your phone (~9 MB). Pair it with the Master by scanning a QR code in Settings → Link Android device.',
+    apkBtn: '⬇ Download APK',
+    manDesc: 'Full guide with voice narration, available in 6 languages:',
+    foot: '© 2026 G7 Enterprise · Beta version — report issues at'
+  }
+};
+function setLang(l) {
+  const t = T[l]; if (!t) return;
+  document.documentElement.lang = l;
+  document.getElementById('subtitle').textContent = t.subtitle;
+  document.getElementById('win-desc').innerHTML = t.winDesc;
+  document.getElementById('win-btn').textContent = t.winBtn;
+  document.getElementById('win-meta').textContent = t.winMeta;
+  document.getElementById('req-desc').innerHTML = t.reqDesc;
+  document.getElementById('apk-desc').textContent = t.apkDesc;
+  document.getElementById('apk-btn').textContent = t.apkBtn;
+  document.getElementById('man-desc').textContent = t.manDesc;
+  document.getElementById('foot').textContent = t.foot;
+  try { localStorage.setItem('ss-lang', l); } catch(e) {}
+}
+try {
+  const saved = localStorage.getItem('ss-lang');
+  const auto = (navigator.language || '').startsWith('en') ? 'en' : 'es';
+  setLang(saved || auto);
+} catch(e) { setLang('es'); }
+</script>
+</body>
+</html>
