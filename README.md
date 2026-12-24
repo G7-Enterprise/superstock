@@ -77,7 +77,7 @@ SuperStock es un sistema de punto de venta e inventario para Windows con:
 </p>
 
 
-`SuperStock_Mobile.apk` — catálogo, pedidos y cobros desde Android. Requiere vinculación con la Master (QR desde **Vincular dispositivo Android** en Configuración).
+`SuperStock_Mobile.apk` — catálogo, pedidos y cobros desde Android, funciona desde cualquier lugar con internet. Vinculación por **código** generado en el Master (Licencias móviles) o por QR/red local.
 
 ---
 
@@ -99,6 +99,27 @@ Pasos: 1) ... 2) ...
 Resultado esperado: ...
 Resultado actual: ...
 ```
+
+---
+
+<details>
+<summary>🔍 Palabras clave y criterios de búsqueda</summary>
+
+SuperStock es un **sistema de punto de venta (POS) e inventario** para Windows y Android, multimoneda (USD/NIO), con facturación, control de stock, clientes, crédito y sincronización móvil.
+
+### Por funcionalidad
+sistema de inventario · control de inventario · punto de venta · software de facturación · caja registradora · control de stock y cobros · facturación multimoneda · POS dólares y córdobas · cálculo de tasa de cambio · cobro mixto efectivo/tarjeta/crédito · control de mermas y devoluciones · catálogo de productos con imagen · control de fechas de caducidad · gestión de clientes y cartera de crédito · agenda de clientes · cierre de caja · exento de IVA · descuentos por porcentaje y monto · inventario por lotes · apartados con anticipo · RRHH y nómina · sincronización móvil · integración con WhatsApp · control de usuarios y permisos
+
+### Por tipo de negocio
+software para tiendas de ropa · boutiques · perfumerías y cosméticos · farmacias · supermercados y minimarkets · ferreterías · distribuidoras · comercios minoristas (retail) · pymes · erp para negocios
+
+### Por región e idioma
+sistema de facturación Nicaragua · POS Nicaragua (córdobas y dólares) · software de inventario en español · sistema de caja en español · control de stock Latinoamérica
+
+### En inglés
+inventory management system · point of sale (POS) software · stock control system · billing and invoicing software · multichannel retail POS · desktop POS application · multi-user POS over LAN · Android POS companion app
+
+</details>
 
 ---
 

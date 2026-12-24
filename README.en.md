@@ -101,6 +101,27 @@ Actual result: ...
 
 ---
 
+<details>
+<summary>🔍 Keywords and search terms</summary>
+
+SuperStock is a **point of sale (POS) and inventory system** for Windows and Android, multi-currency (USD/NIO), with billing, stock control, customers, credit management and mobile sync.
+
+### By feature
+inventory management system · stock control system · point of sale software · billing and invoicing software · cash register system · multi-currency POS (USD/NIO) · exchange rate calculator · mixed payments (cash/card/credit) · returns and shrinkage control · product catalog with images · expiry date tracking · customer and credit portfolio management · customer agenda · cash register closing / sales history · VAT exempt / tax calculation · percentage and fixed-amount discounts · batch inventory · layaway with deposit · HR and payroll · mobile sync · WhatsApp integration · user roles and permissions
+
+### By business type
+software for clothing stores · boutiques · perfume and cosmetics shops · pharmacies · supermarkets and minimarkets · hardware stores · distributors · retail businesses · SMB / SME management software · small business ERP
+
+### By region and language
+facturación Nicaragua · POS Nicaragua (cordobas and dollars) · sistema de inventario en español · software de punto de venta en español · Latin America stock control
+
+### In Spanish
+sistema de inventario · control de inventario · punto de venta · software de facturación · caja registradora · control de stock y cobros · facturación multimoneda · POS dólares y córdobas · mermas y devoluciones · inventario por lotes · pymes
+
+</details>
+
+---
+
 ## ⚖️ Legal notice — BETA
 
 - This is a **test version** with no warranty. Use **test data**, not real customer data.
