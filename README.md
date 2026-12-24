@@ -1,9 +1,9 @@
-# SuperStock — Beta pública
+# SuperStock — Public beta
 
-> ⚠️ **ESTA ES UNA VERSIÓN DE PRUEBA (BETA)**
-> SuperStock está en fase beta. Puede contener errores. **Si encuentras un fallo, repórtalo** — tu reporte nos ayuda a corregirlo antes del lanzamiento comercial.
+> ⚠️ **THIS IS A TEST VERSION (BETA)**
+> SuperStock is in beta. It may contain errors. **If you find a bug, report it** — your report helps us fix it before commercial release.
 
-[![License: Propietario](https://img.shields.io/badge/Licencia-Propietario-red)](LICENSE)
+[![License: Proprietary](https://img.shields.io/badge/Licencia-Propietario-red)](LICENSE)
 
 ---
 
@@ -12,122 +12,122 @@
 <img src="assets/portada-windows.png" alt="SuperStock — Punto de venta e inventario para Windows" width="720">
 </p>
 
-▶️ **[Ver el video de presentación](https://g7-enterprise.github.io/superstock/assets/video-superstock.mp4)** — SuperStock en acción
+▶️ **[Watch the demo video](https://g7-enterprise.github.io/superstock/assets/video-superstock.mp4)** — SuperStock in action
 
-## 🌐 Idiomas
+## 🌐 Languages
 
-- **Español** — este archivo
-- [English](README.en.md) · [Italiano](README.it.md) · [Français](README.fr.md) · [Português](README.pt.md) · [Deutsch](README.de.md)
+- **English** — this file
+- [Español](README.es.md) · [Italiano](README.it.md) · [Français](README.fr.md) · [Português](README.pt.md) · [Deutsch](README.de.md)
 
-El **instalador** incluye además **português (Brasil)** — 7 idiomas en total.
-
----
-
-## ¿Qué es SuperStock?
-
-SuperStock es un sistema de punto de venta e inventario para Windows con:
-
-- 💰 **Caja y ventas** — tickets, pagos mixtos, crédito, devoluciones, cierres de turno
-- 📦 **Inventario por lotes** — entradas, salidas, stock mínimo, mermas, apartados con anticipo
-- 👥 **Clientes y crédito** — cartera, agenda, historial de compras
-- 📱 **App móvil Android** — catálogo, pedidos desde el teléfono, cola de cobros en la Master
-- 🌐 **Red Master/Esclavo** — una tienda central y varias cajas autónomas que sincronizan
-- 🧾 **Catálogo web HTML/PDF** — para publicar tu tienda en línea
-- 🧑‍💼 **RRHH** — empleados, fichaje, horarios, vacaciones, evaluaciones, nómina
-- 🌍 **Interfaz en 6 idiomas** + **manual interactivo** con voz en 6 idiomas
-- 🔒 **Licencias por equipo** con prueba gratuita de 30 días
+The **installer** also includes **português (Brasil)** — 7 languages in total.
 
 ---
 
-## 📥 Requisitos
+## What is SuperStock?
 
-| Componente | Requisito |
+SuperStock is a point-of-sale and inventory system for Windows with:
+
+- 💰 **Cash register and sales** — receipts, mixed payments, credit, returns, shift closures
+- 📦 **Batch inventory** — entries, exits, minimum stock, waste, orders with advance payment
+- 👥 **Customers and credit** — accounts, agenda, purchase history
+- 📱 **Android mobile app** — catalog, orders from your phone, payment queue on the Master
+- 🌐 **Master/Esclavo network** — one central store and several autonomous registers that sync
+- 🧾 **HTML/PDF web catalog** — to publish your store online
+- 🧑‍💼 **HR** — employees, time clock, schedules, vacations, evaluations, payroll
+- 🌍 **Interface in 6 languages** + **interactive manual** with voice in 6 languages
+- 🔒 **Per-machine licenses** with a 30-day free trial
+
+---
+
+## 📥 Requirements
+
+| Component | Requirement |
 |---|---|
-| Sistema | Windows 10/11 (64 bits) |
-| Base de datos | [XAMPP](https://www.apachefriends.org/) con **MySQL** (puerto 3306) — [descarga oficial](https://www.apachefriends.org/download.html) |
-| Red (opcional) | Para modo Master/Esclavo: red local entre equipos |
-| Móvil (opcional) | Android 8+ para la app SuperStock Mobile |
+| System | Windows 10/11 (64-bit) |
+| Database | [XAMPP](https://www.apachefriends.org/) with **MySQL** (port 3306) — [official download](https://www.apachefriends.org/download.html) |
+| Network (optional) | For Master/Esclavo mode: local network between machines |
+| Mobile (optional) | Android 8+ for the SuperStock Mobile app |
 
-> **No incluyas XAMPP en la prueba si ya tienes MySQL/MariaDB** — solo necesitas el servicio corriendo en el puerto 3306.
+> **Do not include XAMPP in the trial if you already have MySQL/MariaDB** — you only need the service running on port 3306.
 
 
-📖 **[Manual interactivo en línea](https://g7-enterprise.github.io/superstock/manual/)** — disponible en 6 idiomas con lectura de voz.
+📖 **[Interactive manual online](https://g7-enterprise.github.io/superstock/manual/)** — available in 6 languages with voice read-aloud.
 
-⬇️ **[Descargar XAMPP](https://www.apachefriends.org/download.html)** — elige el instalador para Windows.
-
----
-
-## 🚀 Instalación (resumen)
-
-1. Instala **XAMPP** y arranca **MySQL** desde el panel de control.
-2. Ejecuta `SuperStock_Network_Setup_vX.X.X.exe` → elige idioma → **Master** (tienda única) o **Slave** (caja autónoma que se conecta a una Master).
-3. Al primer arranque, el asistente te pedirá los **datos de la empresa** (el `tenant_id` se genera solo), el **RUC** y el **usuario administrador**.
-4. El programa crea la base de datos automáticamente.
-
-> El **tenant_id** identifica tu empresa en la nube. No lo compartas ni lo cambies manualmente.
-
-📖 **Manual completo**: se instala junto al programa (`MANUAL_SUPERSTOCK_INTERACTIVO_*.html`) y también está disponible en el menú de ayuda, con selector de idioma y lectura de voz.
+⬇️ **[Download XAMPP](https://www.apachefriends.org/download.html)** — choose the Windows installer.
 
 ---
 
-## 📱 App móvil
+## 🚀 Installation (summary)
+
+1. Install **XAMPP** and start **MySQL** from the control panel.
+2. Run `SuperStock_Network_Setup_vX.X.X.exe` → choose language → **Master** (single store) or **Slave** (autonomous register that connects to a Master).
+3. On first launch, the wizard will ask for your **company details** (the `tenant_id` is generated automatically), your **tax ID (RUC)** and the **administrator user**.
+4. The program creates the database automatically.
+
+> The **tenant_id** identifies your company in the cloud. Do not share it or change it manually.
+
+📖 **Full manual**: it is installed next to the program (`MANUAL_SUPERSTOCK_INTERACTIVO_*.html`) and is also available in the help menu, with language selector and text-to-speech.
+
+---
+
+## 📱 Mobile app
 
 <p align="center">
 <img src="assets/portada-android.png" alt="SuperStock Mobile para Android" width="360">
 </p>
 
 
-`SuperStock_Mobile.apk` — catálogo, pedidos y cobros desde Android, funciona desde cualquier lugar con internet. Vinculación por **código** generado en el Master (Licencias móviles) o por QR/red local.
+`SuperStock_Mobile.apk` — catalog, orders and payments from Android, works from anywhere with internet. Pairing via **code** generated on the Master (Mobile licenses) or QR/local network.
 
 ---
 
-## 🐛 Cómo reportar errores (¡importante!)
+## 🐛 How to report errors (important!)
 
-Abre un **Issue** en este repo con:
+Open an **Issue** in this repo with:
 
-- [ ] **Versión** del programa (aparece en el título de la ventana / `version.json`)
-- [ ] **Qué hacías** (ej: "cancelar venta", "cambiar idioma a alemán")
-- [ ] **Qué pasó** (texto exacto del error o comportamiento raro)
-- [ ] **Captura de pantalla** si aplica
-- [ ] **Logs**: búscalos en la carpeta de instalación (`logs/` o junto al exe) y adjunta el más reciente
+- [ ] **Version** of the program (shown in the window title / `version.json`)
+- [ ] **What you were doing** (e.g., "cancel sale", "change language to German")
+- [ ] **What happened** (exact error text or strange behavior)
+- [ ] **Screenshot** if applicable
+- [ ] **Logs**: look for them in the installation folder (`logs/` or next to the exe) and attach the most recent one
 
-Plantilla rápida:
+Quick template:
 
 ```
-Versión: 4.6.xxx
-Pasos: 1) ... 2) ...
-Resultado esperado: ...
-Resultado actual: ...
+Version: 4.6.xxx
+Steps: 1) ... 2) ...
+Expected result: ...
+Actual result: ...
 ```
 
 ---
 
 <details>
-<summary>🔍 Palabras clave y criterios de búsqueda</summary>
+<summary>🔍 Keywords and search terms</summary>
 
-SuperStock es un **sistema de punto de venta (POS) e inventario** para Windows y Android, multimoneda (USD/NIO), con facturación, control de stock, clientes, crédito y sincronización móvil.
+SuperStock is a **point of sale (POS) and inventory system** for Windows and Android, multi-currency (USD/NIO), with billing, stock control, customers, credit management and mobile sync.
 
-### Por funcionalidad
-sistema de inventario · control de inventario · punto de venta · software de facturación · caja registradora · control de stock y cobros · facturación multimoneda · POS dólares y córdobas · cálculo de tasa de cambio · cobro mixto efectivo/tarjeta/crédito · control de mermas y devoluciones · catálogo de productos con imagen · control de fechas de caducidad · gestión de clientes y cartera de crédito · agenda de clientes · cierre de caja · exento de IVA · descuentos por porcentaje y monto · inventario por lotes · apartados con anticipo · RRHH y nómina · sincronización móvil · integración con WhatsApp · control de usuarios y permisos
+### By feature
+inventory management system · stock control system · point of sale software · billing and invoicing software · cash register system · multi-currency POS (USD/NIO) · exchange rate calculator · mixed payments (cash/card/credit) · returns and shrinkage control · product catalog with images · expiry date tracking · customer and credit portfolio management · customer agenda · cash register closing / sales history · VAT exempt / tax calculation · percentage and fixed-amount discounts · batch inventory · layaway with deposit · HR and payroll · mobile sync · WhatsApp integration · user roles and permissions
 
-### Por tipo de negocio
-software para tiendas de ropa · boutiques · perfumerías y cosméticos · farmacias · supermercados y minimarkets · ferreterías · distribuidoras · comercios minoristas (retail) · pymes · erp para negocios
+### By business type
+software for clothing stores · boutiques · perfume and cosmetics shops · pharmacies · supermarkets and minimarkets · hardware stores · distributors · retail businesses · SMB / SME management software · small business ERP
 
-### Por región e idioma
-sistema de facturación Nicaragua · POS Nicaragua (córdobas y dólares) · software de inventario en español · sistema de caja en español · control de stock Latinoamérica
+### By region and language
+facturación Nicaragua · POS Nicaragua (cordobas and dollars) · sistema de inventario en español · software de punto de venta en español · Latin America stock control
 
-### En inglés
-inventory management system · point of sale (POS) software · stock control system · billing and invoicing software · multichannel retail POS · desktop POS application · multi-user POS over LAN · Android POS companion app
+### In Spanish
+sistema de inventario · control de inventario · punto de venta · software de facturación · caja registradora · control de stock y cobros · facturación multimoneda · POS dólares y córdobas · mermas y devoluciones · inventario por lotes · pymes
 
 </details>
 
 ---
 
-## ⚖️ Aviso legal — BETA
+## ⚖️ Legal notice — BETA
 
-- Esta es una **versión de prueba** sin garantía. Usa **datos de prueba**, no datos reales de clientes.
-- El programa está protegido por licencia: cada PC se identifica por hardware y tiene **30 días de prueba**.
-- No redistribuyas el instalador como propio ni elimines los avisos de licencia.
-- Los errores encontrados durante la beta serán corregidos antes del lanzamiento comercial.
+- This is a **test version** with no warranty. Use **test data**, not real customer data.
+- The program is license-protected: each PC is identified by hardware and has a **30-day trial**.
+- Do not redistribute the installer as your own or remove license notices.
+- Errors found during the beta will be fixed before commercial release.
 
-© 2026 G7 Enterprise — Todos los derechos reservados.
+© 2026 G7 Enterprise — All rights reserved.
