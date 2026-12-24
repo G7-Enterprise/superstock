@@ -95,6 +95,7 @@
   <footer>
     <span id="foot">© 2026 G7 Enterprise · Versión beta — reporta fallos en</span>
     <a href="https://github.com/G7-Enterprise/superstock/issues" target="_blank" rel="noopener">GitHub Issues</a>
+    · <a id="repo-link" href="https://github.com/G7-Enterprise/superstock" target="_blank" rel="noopener">Repositorio</a>
   </footer>
 </div>
 
@@ -104,23 +105,25 @@ const T = {
     subtitle: 'Punto de venta e inventario para Windows y Android',
     winDesc: 'Instalador completo (~525 MB). Incluye todo lo necesario; en el asistente eliges si este equipo será <b>Master</b> (tienda principal) o <b>Esclavo</b> (caja que se conecta a una Master).',
     winBtn: '⬇ Descargar para Windows',
-    winMeta: 'Versión 4.6.329 · Windows 10/11 64 bits · Requiere XAMPP/MySQL en modo Master',
+    winMeta: 'Versión 4.6.386 · Windows 10/11 64 bits · Requiere XAMPP/MySQL en modo Master',
     reqDesc: 'El equipo <b>Master</b> necesita MySQL corriendo en el puerto 3306. Si no tienes XAMPP, descárgalo e instálalo <b>antes</b> de SuperStock. Los equipos esclavos no lo necesitan (MariaDB va incluido).',
-    apkDesc: 'Catálogo, pedidos y cobros desde el teléfono (~9 MB). Se vincula a la Master escaneando un QR desde Configuración → Vincular dispositivo Android.',
+    apkDesc: 'Catálogo, pedidos y cobros desde el teléfono (~9 MB). Funciona desde cualquier lugar con internet; se vincula con un código generado en el Master (Licencias móviles) o por QR/red local.',
     apkBtn: '⬇ Descargar APK',
     manDesc: 'Guía completa con lectura de voz, disponible en 6 idiomas:',
-    foot: '© 2026 G7 Enterprise · Versión beta — reporta fallos en'
+    foot: '© 2026 G7 Enterprise · Versión beta — reporta fallos en',
+    repo: 'Repositorio'
   },
   en: {
     subtitle: 'Point of sale and inventory for Windows and Android',
     winDesc: 'Full installer (~525 MB). Includes everything needed; the wizard lets you choose whether this PC will be <b>Master</b> (main store) or <b>Slave</b> (register connecting to a Master).',
     winBtn: '⬇ Download for Windows',
-    winMeta: 'Version 4.6.329 · Windows 10/11 64-bit · Requires XAMPP/MySQL in Master mode',
+    winMeta: 'Version 4.6.386 · Windows 10/11 64-bit · Requires XAMPP/MySQL in Master mode',
     reqDesc: 'The <b>Master</b> PC needs MySQL running on port 3306. If you don\'t have XAMPP, download and install it <b>before</b> SuperStock. Slave PCs don\'t need it (MariaDB is bundled).',
-    apkDesc: 'Catalog, orders and payments from your phone (~9 MB). Pair it with the Master by scanning a QR code in Settings → Link Android device.',
+    apkDesc: 'Catalog, orders and payments from your phone (~9 MB). Works from anywhere with internet; pair it with a code generated on the Master (Mobile licenses) or QR/local network.',
     apkBtn: '⬇ Download APK',
     manDesc: 'Full guide with voice narration, available in 6 languages:',
-    foot: '© 2026 G7 Enterprise · Beta version — report issues at'
+    foot: '© 2026 G7 Enterprise · Beta version — report issues at',
+    repo: 'Repository'
   }
 };
 function setLang(l) {
@@ -135,6 +138,7 @@ function setLang(l) {
   document.getElementById('apk-btn').textContent = t.apkBtn;
   document.getElementById('man-desc').textContent = t.manDesc;
   document.getElementById('foot').textContent = t.foot;
+  document.getElementById('repo-link').textContent = t.repo;
   try { localStorage.setItem('ss-lang', l); } catch(e) {}
 }
 try {
